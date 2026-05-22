@@ -1,0 +1,14 @@
+node_modules/
+output/
+.DS_Store
+*.log
+.env
+
+# 작업 폴더 내 별개 프로젝트/중복 (이 레포에 포함하지 않음)
+insta-carousel-builder/
+instagram-cardnews/
+AGENTS.md
+
+# Claude Code 로컬 설정 (개인별)
+.claude/settings.local.json
+

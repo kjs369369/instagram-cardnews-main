@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+  :root {
+    --navy: #1a2332;
+    --gold: #d4af37;
+    --ivory: #f5f1e8;
+    --text-mute: #5a6478;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1080px; height: 1350px;
+    font-family: 'Pretendard Variable', Pretendard, sans-serif;
+    background: var(--ivory);
+    overflow: hidden;
+  }
+  .card {
+    width: 1080px; height: 1350px;
+    background: var(--ivory);
+    position: relative;
+    padding: 100px 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  /* 좌측 상단 골드 바 */
+  .gold-bar {
+    position: absolute; top: 0; left: 90px;
+    width: 8px; height: 200px;
+    background: var(--gold);
+  }
+  /* 우측 상단 데코 점 */
+  .dots {
+    position: absolute; top: 100px; right: 90px;
+    display: flex; gap: 12px;
+  }
+  .dots span {
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: var(--gold);
+  }
+  .dots span:nth-child(1) { opacity: 0.3; }
+  .dots span:nth-child(2) { opacity: 0.6; }
+  .dots span:nth-child(3) { opacity: 1; }
+
+  /* 큰 숫자 */
+  .number {
+    color: var(--gold);
+    font-size: 180px;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -8px;
+    margin-top: 80px;
+    margin-bottom: 40px;
+  }
+  /* 작은 라벨 */
+  .label {
+    display: inline-block;
+    padding: 8px 20px;
+    background: var(--navy);
+    color: var(--ivory);
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+  }
+  /* 메인 타이틀 */
+  .title {
+    color: var(--navy);
+    font-size: 86px;
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-bottom: 24px;
+  }
+  /* 서브타이틀 */
+  .subtitle {
+    color: var(--gold);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 60px;
+  }
+  /* 구분선 */
+  .divider {
+    width: 120px; height: 4px;
+    background: var(--navy);
+    margin-bottom: 50px;
+  }
+  /* 본문 */
+  .body {
+    color: var(--navy);
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 1.55;
+    letter-spacing: -0.5px;
+    white-space: pre-line;
+  }
+  /* 하단 푸터 */
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    border-top: 2px solid var(--navy);
+  }
+  .footer .page {
+    color: var(--navy);
+    font-size: 26px;
+    font-weight: 700;
+  }
+  .footer .brand {
+    color: var(--text-mute);
+    font-size: 24px;
+    font-weight: 500;
+  }
+  .footer .swipe {
+    color: var(--gold);
+    font-size: 24px;
+    font-weight: 700;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="gold-bar"></div>
+  <div class="dots"><span></span><span></span><span></span></div>
+
+  <div>
+    <div class="number">{{number}}</div>
+    <span class="label">{{subtitle}}</span>
+    <h1 class="title">{{title}}</h1>
+    <div class="divider"></div>
+    <p class="body">{{body}}</p>
+  </div>
+
+  <div class="footer">
+    <span class="page">{{page}} / 10</span>
+    <span class="brand">{{channel}}</span>
+    <span class="swipe">SWIPE →</span>
+  </div>
+</div>
+</body>
+</html>

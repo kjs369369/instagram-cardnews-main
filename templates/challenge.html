@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+  :root {
+    --navy: #1a2332;
+    --gold: #d4af37;
+    --ivory: #f5f1e8;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1080px; height: 1350px;
+    font-family: 'Pretendard Variable', Pretendard, sans-serif;
+    background: var(--ivory);
+    overflow: hidden;
+  }
+  .card {
+    width: 1080px; height: 1350px;
+    background:
+      radial-gradient(circle at 50% 25%, rgba(212, 175, 55, 0.18) 0%, transparent 55%),
+      var(--ivory);
+    position: relative;
+    padding: 90px 80px 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .badge-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 50px;
+  }
+  .emoji { font-size: 56px; line-height: 1; }
+  .label {
+    display: inline-block;
+    padding: 14px 32px;
+    background: var(--navy);
+    color: var(--ivory);
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+  }
+  .question {
+    color: var(--navy);
+    font-size: 76px;
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-bottom: 60px;
+  }
+  .options {
+    display: flex;
+    gap: 28px;
+    width: 100%;
+    margin-bottom: 56px;
+  }
+  .option {
+    flex: 1;
+    padding: 56px 20px;
+    background: var(--navy);
+    color: var(--ivory);
+    font-size: 44px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    border: 4px solid var(--gold);
+    line-height: 1.2;
+  }
+  .prize-box {
+    width: 100%;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 28px 36px;
+    margin-bottom: 36px;
+    text-align: left;
+  }
+  .prize-label {
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+  }
+  .prize-text {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.3px;
+  }
+  .arrow {
+    color: var(--navy);
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+  }
+  .footer {
+    margin-top: auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 22px;
+    border-top: 2px solid var(--navy);
+  }
+  .footer .page {
+    color: var(--navy);
+    font-size: 24px;
+    font-weight: 700;
+  }
+  .footer .brand {
+    color: var(--navy);
+    opacity: 0.6;
+    font-size: 24px;
+    font-weight: 500;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="badge-row">
+    <span class="emoji">💬</span>
+    <span class="label">{{label}}</span>
+  </div>
+  <h1 class="question">{{question}}</h1>
+  <div class="options">
+    <div class="option">{{option1}}</div>
+    <div class="option">{{option2}}</div>
+  </div>
+  <div class="prize-box">
+    <div class="prize-label">🏆 PRIZE</div>
+    <div class="prize-text">{{prize}}</div>
+  </div>
+  <div class="arrow">{{arrow}}</div>
+  <div class="footer">
+    <span class="page">{{page}} / 10</span>
+    <span class="brand">{{channel}}</span>
+  </div>
+</div>
+</body>
+</html>

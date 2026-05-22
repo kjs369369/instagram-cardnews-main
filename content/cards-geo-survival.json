@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "series": "GEO 마케팅 시리즈",
+    "channel": "@AICLab_TV",
+    "totalPages": 10
+  },
+  "cards": [
+    {
+      "page": 1,
+      "type": "cover",
+      "badge": "GEO 생존전략",
+      "title": "검색이\n사라지는 시대",
+      "subtitle": "AI가 답을 대신 말하는 지금,\n살아남는 콘텐츠는 따로 있다",
+      "highlight": "6가지 생존법"
+    },
+    {
+      "page": 2,
+      "type": "challenge",
+      "label": "잠깐, 질문 하나",
+      "question": "당신의 글,\nChatGPT가\n인용하고 있나요?",
+      "prize": "인용되지 않으면\n존재하지 않는 것과 같습니다",
+      "arrow": "↓"
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "number": "01",
+      "title": "Answer-First 원칙",
+      "subtitle": "첫 문장이 모든 것",
+      "body": "AI는 첫 문단을 그대로 인용합니다.\n질문 → 한 줄 답 → 근거 순서로.\n결론을 맨 앞에 두는 글이 살아남습니다."
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "number": "02",
+      "title": "숫자를 무기로",
+      "subtitle": "통계·수치 인용",
+      "body": "\"많은 사람이\"가 아니라\n\"73%가\"로 쓰세요.\n구체적 수치 1개당 인용률 +40%\n(Princeton KDD 2024 연구)"
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "number": "03",
+      "title": "출처를 밝혀라",
+      "subtitle": "AI 신뢰 신호",
+      "body": "통계 옆에 출처 링크,\n인용문 옆에 화자 이름.\n검증 가능한 글만\nAI가 안심하고 인용합니다."
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "number": "04",
+      "title": "FAQ는 필수",
+      "subtitle": "AI가 가장 좋아하는 구조",
+      "body": "질문-답변 쌍은\nAI 학습 데이터의 황금 포맷.\n글 끝에 FAQ 3개만 넣어도\n노출 확률이 달라집니다."
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "number": "05",
+      "title": "저자가 누구냐",
+      "subtitle": "E-E-A-T 권위 신호",
+      "body": "익명 글은 AI가 외면합니다.\n저자 소개·경력·자격증을\n반드시 명시하세요.\n사람보다 AI가 더 깐깐합니다."
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "number": "06",
+      "title": "한 곳에 올인 금지",
+      "subtitle": "멀티플랫폼 송출",
+      "body": "블로그·유튜브·인스타·노트·X.\n같은 메시지를 여러 곳에 뿌리세요.\nAI는 여러 출처에서 보이는\n콘텐츠를 더 신뢰합니다."
+    },
+    {
+      "page": 9,
+      "type": "mission",
+      "label": "오늘의 미션",
+      "title": "Day 1\n실전 체크",
+      "requirements": "✓ 기존 글 1개 선택\n✓ 워드 또는 메모장 준비",
+      "steps": "① 첫 문장을 \"답\"으로 다시 쓰기\n② 본문에 통계 1개 + 출처 삽입\n③ 글 끝에 FAQ 3개 추가",
+      "duration": "소요 시간 30분",
+      "callToAction": "이 3가지만 해도\nAI 인용 확률이 바뀝니다"
+    },
+    {
+      "page": 10,
+      "type": "cta",
+      "title": "GEO를\n더 깊이 배우려면",
+      "subtitle": "메이TV에서 매주 만나요",
+      "homepage": "kimjinsoo.vercel.app",
+      "email": "info@aiclab2020.com",
+      "book": "저서 《이것이 GEO마케팅이다》"
+    }
+  ]
+}

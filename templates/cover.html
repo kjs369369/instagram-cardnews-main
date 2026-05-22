@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+  :root {
+    --navy: #1a2332;
+    --gold: #d4af37;
+    --ivory: #f5f1e8;
+    --gold-soft: #e8d68f;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1080px; height: 1350px;
+    font-family: 'Pretendard Variable', Pretendard, -apple-system, sans-serif;
+    background: var(--navy);
+    overflow: hidden;
+  }
+  .card {
+    width: 1080px; height: 1350px;
+    background:
+      radial-gradient(circle at 85% 15%, rgba(212, 175, 55, 0.18) 0%, transparent 45%),
+      radial-gradient(circle at 15% 85%, rgba(212, 175, 55, 0.12) 0%, transparent 50%),
+      linear-gradient(135deg, #1a2332 0%, #0f1620 100%);
+    position: relative;
+    padding: 100px 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  /* 데코 라인 */
+  .deco-top {
+    position: absolute; top: 70px; left: 90px;
+    width: 80px; height: 4px;
+    background: var(--gold);
+  }
+  .deco-grid {
+    position: absolute; top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-image:
+      linear-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+  /* 상단 영역 */
+  .top {
+    position: relative; z-index: 2;
+    margin-top: 60px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 14px 28px;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 50px;
+  }
+  .highlight {
+    display: inline-block;
+    margin-left: 16px;
+    padding: 14px 24px;
+    background: transparent;
+    color: var(--gold);
+    border: 2px solid var(--gold);
+    font-size: 24px;
+    font-weight: 700;
+  }
+  /* 메인 타이틀 */
+  .title {
+    color: var(--ivory);
+    font-size: 142px;
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: -3px;
+    margin-top: 80px;
+  }
+  .title-accent {
+    color: var(--gold);
+    display: inline-block;
+    position: relative;
+  }
+  /* 서브타이틀 */
+  .subtitle {
+    color: var(--gold-soft);
+    font-size: 38px;
+    font-weight: 500;
+    margin-top: 60px;
+    line-height: 1.4;
+    letter-spacing: -0.5px;
+  }
+  /* 하단 영역 */
+  .footer {
+    position: relative; z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+    border-top: 2px solid rgba(212, 175, 55, 0.3);
+  }
+  .footer .page {
+    color: var(--gold);
+    font-size: 32px;
+    font-weight: 800;
+  }
+  .footer .brand {
+    color: var(--ivory);
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  .footer .swipe {
+    color: var(--gold);
+    font-size: 26px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco-grid"></div>
+  <div class="deco-top"></div>
+
+  <div class="top">
+    <span class="badge">{{badge}}</span>
+    <span class="highlight">{{highlight}}</span>
+    <h1 class="title">{{title}}</h1>
+    <p class="subtitle">{{subtitle}}</p>
+  </div>
+
+  <div class="footer">
+    <span class="page">01 / 10</span>
+    <span class="brand">{{channel}}</span>
+    <span class="swipe">SWIPE →</span>
+  </div>
+</div>
+</body>
+</html>

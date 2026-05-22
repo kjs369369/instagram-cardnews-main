@@ -1,0 +1,16 @@
+{
+  "name": "instagram-cardnews",
+  "version": "1.0.0",
+  "description": "메이TV 인스타그램 카드뉴스 자동 생성기",
+  "main": "scripts/generate.js",
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "install-browser": "playwright install chromium"
+  },
+  "keywords": ["instagram", "cardnews", "playwright", "GEO"],
+  "author": "김진수 (May Writer) - AICLab",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.45.0"
+  }
+}

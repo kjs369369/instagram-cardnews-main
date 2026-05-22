@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+  :root {
+    --navy: #1a2332;
+    --gold: #d4af37;
+    --ivory: #f5f1e8;
+    --gold-soft: #e8d68f;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1080px; height: 1350px;
+    font-family: 'Pretendard Variable', Pretendard, sans-serif;
+    background: var(--navy);
+    overflow: hidden;
+  }
+  .card {
+    width: 1080px; height: 1350px;
+    background:
+      radial-gradient(circle at 85% 15%, rgba(212, 175, 55, 0.22) 0%, transparent 50%),
+      radial-gradient(circle at 15% 90%, rgba(212, 175, 55, 0.12) 0%, transparent 55%),
+      linear-gradient(135deg, #1a2332 0%, #0f1620 100%);
+    position: relative;
+    padding: 90px 90px 70px;
+    display: flex;
+    flex-direction: column;
+  }
+  .badge-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 50px;
+  }
+  .emoji {
+    font-size: 60px;
+    line-height: 1;
+  }
+  .label {
+    display: inline-block;
+    padding: 14px 32px;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 1px;
+  }
+  .title {
+    color: var(--ivory);
+    font-size: 78px;
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin-bottom: 36px;
+  }
+  .meta {
+    display: flex;
+    gap: 36px;
+    margin-bottom: 50px;
+  }
+  .meta-item {
+    color: var(--gold-soft);
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+  }
+  .steps {
+    background: rgba(245, 241, 232, 0.07);
+    border-left: 6px solid var(--gold);
+    padding: 44px 50px;
+    color: var(--ivory);
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.7;
+    letter-spacing: -0.3px;
+    white-space: pre-line;
+    margin-bottom: 40px;
+  }
+  .cta {
+    color: var(--gold);
+    font-size: 32px;
+    font-weight: 800;
+    text-align: center;
+    padding: 26px 0;
+    border-top: 2px solid rgba(212, 175, 55, 0.4);
+    border-bottom: 2px solid rgba(212, 175, 55, 0.4);
+    letter-spacing: -0.3px;
+  }
+  .footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 26px;
+  }
+  .footer .page {
+    color: var(--gold);
+    font-size: 24px;
+    font-weight: 700;
+  }
+  .footer .brand {
+    color: var(--ivory);
+    opacity: 0.65;
+    font-size: 24px;
+    font-weight: 500;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="badge-row">
+    <span class="emoji">🎯</span>
+    <span class="label">{{label}}</span>
+  </div>
+  <h1 class="title">{{title}}</h1>
+  <div class="meta">
+    <span class="meta-item">⏱ {{duration}}</span>
+    <span class="meta-item">📱 {{requirements}}</span>
+  </div>
+  <div class="steps">{{steps}}</div>
+  <div class="cta">{{callToAction}}</div>
+  <div class="footer">
+    <span class="page">{{page}} / 10</span>
+    <span class="brand">{{channel}}</span>
+  </div>
+</div>
+</body>
+</html>

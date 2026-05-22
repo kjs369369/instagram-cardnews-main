@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GEO 생존전략 카드뉴스 | 메이TV (@AICLab_TV)</title>
+<meta name="description" content="AI 검색 시대, 살아남는 콘텐츠의 6가지 생존법. 메이TV가 만든 인스타그램 카드뉴스 10장.">
+<meta property="og:title" content="GEO 생존전략 — 검색이 사라지는 시대">
+<meta property="og:description" content="AI가 답을 대신 말하는 지금, 살아남는 콘텐츠는 따로 있다">
+<meta property="og:image" content="/output/geo-survival/card-01.png">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+  :root {
+    --navy: #1a2332;
+    --gold: #d4af37;
+    --ivory: #f5f1e8;
+    --gold-soft: #e8d68f;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    font-family: 'Pretendard Variable', Pretendard, sans-serif;
+    background: var(--ivory);
+    color: var(--navy);
+    line-height: 1.6;
+  }
+  body { min-height: 100vh; }
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 24px;
+  }
+  .hero {
+    text-align: center;
+    padding: 60px 0 80px;
+    border-bottom: 2px solid rgba(26, 35, 50, 0.08);
+    margin-bottom: 80px;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--ivory);
+    padding: 8px 20px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+  }
+  h1 .accent { color: var(--gold); }
+  .subtitle {
+    font-size: clamp(16px, 2vw, 20px);
+    color: rgba(26, 35, 50, 0.7);
+    max-width: 600px;
+    margin: 0 auto 36px;
+  }
+  .meta-row {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-size: 14px;
+    color: rgba(26, 35, 50, 0.6);
+  }
+  .meta-row strong { color: var(--navy); font-weight: 700; }
+  .actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 36px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+  }
+  .btn-primary { background: var(--navy); color: var(--ivory); }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(26, 35, 50, 0.25);
+  }
+  .btn-secondary {
+    background: transparent;
+    color: var(--navy);
+    border: 2px solid var(--navy);
+  }
+  .btn-secondary:hover { background: var(--navy); color: var(--ivory); }
+  section h2 {
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 900;
+    margin-bottom: 32px;
+    letter-spacing: -0.5px;
+  }
+  section h2 .dot { color: var(--gold); }
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 80px;
+  }
+  .card-tile {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(26, 35, 50, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+    position: relative;
+  }
+  .card-tile:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(26, 35, 50, 0.18);
+  }
+  .card-tile img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+  }
+  .card-tile .label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--navy);
+    color: var(--ivory);
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 800;
+    border-radius: 4px;
+    letter-spacing: 1px;
+  }
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 80px;
+  }
+  .info-card {
+    background: white;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(26, 35, 50, 0.05);
+  }
+  .info-card h3 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 12px;
+  }
+  .info-card h3 .num {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 4px;
+  }
+  .info-card p {
+    color: rgba(26, 35, 50, 0.7);
+    font-size: 15px;
+  }
+  .info-card code {
+    background: var(--ivory);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+    color: var(--navy);
+  }
+  footer {
+    text-align: center;
+    padding: 60px 0 40px;
+    border-top: 2px solid rgba(26, 35, 50, 0.08);
+    color: rgba(26, 35, 50, 0.6);
+    font-size: 14px;
+  }
+  footer .channel {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  footer .links {
+    margin-top: 16px;
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  footer .links a {
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 2px;
+  }
+  .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    cursor: zoom-out;
+  }
+  .modal.open { display: flex; }
+  .modal img {
+    max-width: 100%;
+    max-height: 90vh;
+    border-radius: 8px;
+    box-shadow: 0 16px 64px rgba(0, 0, 0, 0.5);
+  }
+  .modal-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: white;
+    border: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 700;
+  }
+  @media (max-width: 640px) {
+    .container { padding: 40px 16px; }
+    .gallery { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="hero">
+    <span class="badge">GEO 생존전략</span>
+    <h1>검색이 사라지는 시대,<br><span class="accent">살아남는 콘텐츠</span>는?</h1>
+    <p class="subtitle">AI가 답을 대신 말하는 지금, 인용되지 않으면 존재하지 않는 것과 같습니다. 메이TV가 정리한 6가지 생존법.</p>
+    <div class="meta-row">
+      <span><strong>10장</strong> · 1080×1350</span>
+      <span><strong>Pretendard</strong> · 딥네이비 + 골드</span>
+      <span><strong>@AICLab_TV</strong></span>
+    </div>
+    <div class="actions">
+      <a href="https://www.youtube.com/@AICLab_TV" class="btn btn-primary" target="_blank" rel="noopener">📺 메이TV 구독</a>
+      <a href="https://github.com/kjs369369/instagram-cardnews" class="btn btn-secondary" target="_blank" rel="noopener">⚙️ GitHub 소스코드</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>10장 카드뉴스 <span class="dot">·</span> 미리보기</h2>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section>
+    <h2>이렇게 만들었어요 <span class="dot">·</span> 워크플로우</h2>
+    <div class="info-grid">
+      <div class="info-card">
+        <h3><span class="num">01</span>JSON 작성</h3>
+        <p><code>content/cards.json</code>에 카드 10장 텍스트만 입력. 디자인은 손대지 않습니다.</p>
+      </div>
+      <div class="info-card">
+        <h3><span class="num">02</span>HTML 템플릿</h3>
+        <p>5종 템플릿 (cover · content · cta · challenge · mission). 각 카드 타입별로 자동 매칭.</p>
+      </div>
+      <div class="info-card">
+        <h3><span class="num">03</span>Playwright 캡처</h3>
+        <p><code>node scripts/generate.js</code> 한 줄로 chromium이 1080×1350 PNG로 자동 캡처.</p>
+      </div>
+      <div class="info-card">
+        <h3><span class="num">04</span>인스타 업로드</h3>
+        <p><code>output/</code> 폴더의 10장을 순서대로 선택해서 게시. 끝.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="channel">메이TV · @AICLab_TV</div>
+    <div>김진수(May 작가) · AICLab 소장 · 메이랜드AI비즈랩 CEO</div>
+    <div class="links">
+      <a href="https://www.youtube.com/@AICLab_TV" target="_blank" rel="noopener">YouTube</a>
+      <a href="mailto:info@aiclab2020.com">info@aiclab2020.com</a>
+      <a href="https://github.com/kjs369369/instagram-cardnews" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p style="margin-top: 24px; font-size: 12px;">저서 《이것이 GEO마케팅이다》 · MIT License</p>
+  </footer>
+</div>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <button class="modal-close" id="modalClose" aria-label="닫기">✕</button>
+  <img id="modalImg" alt="">
+</div>
+
+<script>
+  const cards = [
+    { n: '01', label: 'COVER',     alt: '검색이 사라지는 시대' },
+    { n: '02', label: 'CHALLENGE', alt: 'ChatGPT가 인용하고 있나요?' },
+    { n: '03', label: '01',        alt: 'Answer-First 원칙' },
+    { n: '04', label: '02',        alt: '숫자를 무기로' },
+    { n: '05', label: '03',        alt: '출처를 밝혀라' },
+    { n: '06', label: '04',        alt: 'FAQ는 필수' },
+    { n: '07', label: '05',        alt: '저자가 누구냐' },
+    { n: '08', label: '06',        alt: '한 곳에 올인 금지' },
+    { n: '09', label: 'MISSION',   alt: 'Day 1 실전 체크' },
+    { n: '10', label: 'CTA',       alt: '메이TV에서 만나요' },
+  ];
+
+  const gallery = document.getElementById('gallery');
+  for (const c of cards) {
+    const tile = document.createElement('div');
+    tile.className = 'card-tile';
+    const src = 'output/geo-survival/card-' + c.n + '.png';
+    tile.dataset.img = src;
+
+    const label = document.createElement('span');
+    label.className = 'label';
+    label.textContent = c.label;
+
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = c.alt;
+    img.loading = 'lazy';
+
+    tile.appendChild(label);
+    tile.appendChild(img);
+    gallery.appendChild(tile);
+  }
+
+  const modal = document.getElementById('modal');
+  const modalImg = document.getElementById('modalImg');
+  const modalClose = document.getElementById('modalClose');
+
+  function openModal(src) {
+    modalImg.src = src;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+  }
+  function closeModal() {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    modalImg.src = '';
+  }
+
+  gallery.addEventListener('click', e => {
+    const tile = e.target.closest('.card-tile');
+    if (tile) openModal(tile.dataset.img);
+  });
+  modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+  modalClose.addEventListener('click', closeModal);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>

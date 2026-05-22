@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "series": "AI 시대 생존 가이드",
+    "episode": "01",
+    "episodeTitle": "Web vs App",
+    "channel": "@AICLab_TV",
+    "totalPages": 10
+  },
+  "cards": [
+    {
+      "page": 1,
+      "type": "cover",
+      "badge": "디지털 기초 01",
+      "title": "Web vs App\n뭐가 다를까?",
+      "subtitle": "매일 쓰는데 막상 설명하긴 어려운 그것",
+      "highlight": "5060도 OK"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "number": "01",
+      "title": "Web이란?",
+      "subtitle": "브라우저로 들어가는 곳",
+      "body": "크롬·사파리·엣지를 열고 주소(URL)를 치면 나오는 화면입니다. 설치할 필요 없이 인터넷만 있으면 어디서든 접속 가능합니다."
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "number": "02",
+      "title": "App이란?",
+      "subtitle": "내 폰에 설치하는 것",
+      "body": "앱스토어(아이폰)·플레이스토어(안드로이드)에서 다운받아 설치한 프로그램입니다. 알림을 받을 수 있고 훨씬 빠르게 열립니다."
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "number": "03",
+      "title": "같은 서비스, 두 얼굴",
+      "subtitle": "인스타·카톡·네이버",
+      "body": "대부분의 서비스는 Web과 App 둘 다 있습니다. 인스타그램도 instagram.com(웹)으로 들어가거나 앱으로 쓸 수 있죠."
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "number": "04",
+      "title": "언제 Web을 쓸까",
+      "subtitle": "한 번만 쓸 때",
+      "body": "처음 가보는 사이트, 비교·검색 용도, 설치하기 싫은 서비스. PC에서 작업할 때는 보통 Web이 더 편합니다."
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "number": "05",
+      "title": "언제 App을 쓸까",
+      "subtitle": "매일 쓸 때",
+      "body": "카톡·은행·배달처럼 자주 쓰거나 알림이 필요한 서비스. 폰에서는 App이 훨씬 빠르고 편합니다."
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "number": "06",
+      "title": "한 줄 정리",
+      "subtitle": "외우면 평생 안 헷갈림",
+      "body": "Web = 접속 (어디서든)\nApp = 설치 (내 폰에만)\n둘 다 = 보통의 서비스"
+    },
+    {
+      "page": 8,
+      "type": "mission",
+      "label": "오늘의 미션",
+      "title": "Web과 App, 직접 비교",
+      "duration": "3분",
+      "requirements": "폰 + PC",
+      "steps": "STEP 1. 폰에서 카카오톡 앱 열기\nSTEP 2. PC 브라우저로 kakao.com 접속\nSTEP 3. 두 화면 차이 인증샷 📸",
+      "callToAction": "해보고 댓글에 인증해요!"
+    },
+    {
+      "page": 9,
+      "type": "challenge",
+      "label": "댓글 챌린지",
+      "question": "여러분은 어느 쪽?",
+      "option1": "🌐 Web파",
+      "option2": "📱 App파",
+      "prize": "매주 댓글 단 분 중 추첨하여 책 《이것이 GEO마케팅이다》 선물",
+      "arrow": "↓ 지금 댓글 ↓"
+    },
+    {
+      "page": 10,
+      "type": "cta",
+      "title": "다음 회차도 기대해주세요",
+      "subtitle": "02회 · 프론트엔드 vs 백엔드",
+      "homepage": "kimjinsoo.vercel.app",
+      "email": "info@aiclab2020.com",
+      "book": "저서 《이것이 GEO마케팅이다》"
+    }
+  ]
+}
