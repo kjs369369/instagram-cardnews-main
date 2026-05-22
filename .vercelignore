@@ -6,3 +6,5 @@ node_modules
 .git
 output/cards
 output/01-web-vs-app
+og-source.html
+scripts/capture-og.js
